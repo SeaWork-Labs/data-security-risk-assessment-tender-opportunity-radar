@@ -1,0 +1,19 @@
+display_name: "数据安全风险评估招投标商机雷达"
+display_name_en: "Data Security Risk Assessment Tender Opportunity Radar"
+short_description: "发现数据安全风险评估服务招采线索，核验评估对象与交付物口径"
+description: "查询以数据安全风险评估服务为标的的招标、中标及采购意向公告，覆盖数据安全风险评估与自查排查、数据安全评估与合规咨询、数据分类分级与重要数据识别评估、个人信息保护影响评估、数据出境安全评估咨询、数据安全能力成熟度评估及评估报告与整改建议服务；评估对象与数据资产范围、评估依据与标准、方法与工具、交付物、人员资质与保密要求、周期与验收考核及金额口径以公告及采购文件原文为准，不预设评估等级、标准编号、数据级别或合规结论。默认全国近30个自然日第1页，按需核验评估范围与金额口径，分析默认近6个月有限样本。区分风险评估与咨询测评服务、数据安全产品与平台建设、整改加固与运营服务三类；等保测评与密评、渗透测试与漏洞扫描、网络安全保障与工控安全评估、数据治理平台与数据分类分级工具、数据安全设备软件供货、通用信息安全招采及物理安保不自动纳入。整包总额不等于评估服务分项金额，不索取涉密数据资产清单、真实数据样本、个人信息、账号密钥与漏洞细节，不执行实际评估或扫描，不输出合规结论与资质判定。关键词命中不等于确定商机或投标资格。"
+default_prompt: "使用 $data-security-risk-assessment-tender-opportunity-radar 查找数据安全风险评估服务商机，并依据公告核验评估对象与数据资产范围、评估依据与标准、方法与交付物、人员资质与保密要求、周期与验收及金额口径。"
+examples_zh:
+  - "查全国近30天数据安全风险评估服务招标与采购意向公告，先看第1页。"
+  - "核验这份公告是否明确写出评估对象与数据资产范围、评估依据与标准、方法与交付物、人员资质与保密要求、周期与验收及金额口径。"
+  - "分析近6个月数据安全风险评估公告的地区分布，区分评估与咨询测评服务、数据安全产品与平台建设、整改加固与运营服务三类，说明样本范围与限制。"
+examples_en:
+  - "Find data security risk assessment service tenders and procurement intentions nationwide from the last 30 days and show the first page."
+  - "Verify whether this notice states the assessed scope and data assets, evaluation basis and standards, methods and deliverables, team qualifications, confidentiality, schedule, acceptance and price basis."
+  - "Analyze the regional distribution of data security risk assessment notices over the last six months, separating assessment and consulting services, security product and platform builds, and remediation or operations services, and state the sample limits."
+interface:
+  display_name: "数据安全风险评估招投标商机雷达"
+  short_description: "发现数据安全风险评估服务招采线索，核验评估对象与交付物口径"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $data-security-risk-assessment-tender-opportunity-radar 查找并核验数据安全风险评估服务商机。"
